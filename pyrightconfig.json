@@ -1,0 +1,6 @@
+{
+  "include": ["*.py", "tests"],
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": ["models/Video-Depth-Anything"]
+}

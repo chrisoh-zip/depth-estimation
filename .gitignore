@@ -1,0 +1,11 @@
+.venv/
+.cache/
+models/
+media/
+exports/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.MOV
+*.mov
+*.mp4
